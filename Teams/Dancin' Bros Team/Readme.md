@@ -21,6 +21,9 @@ ___
 ## TEAM MEMBERS
 
 *David Israel Ortega González*
+
 *David Alejandro Ortega García*
+
 *Oliver Sebastian Ortega García*
+
 *Jaquelin de los Ángeles García Constantino*
