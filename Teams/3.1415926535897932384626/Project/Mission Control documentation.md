@@ -35,6 +35,6 @@ __________________
 
 ## NASA Data
 
-[NASA Earth Data Instrument Catalog] (https://www.earthdata.nasa.gov/data/instruments)
+[NASA Earth Data Instrument Catalog](https://www.earthdata.nasa.gov/data/instruments)
 
-[NASA Small Spacecrafts Systems Virtual Institute S3VI] (https://www.nasa.gov/smallsat-institute/)
+[NASA Small Spacecrafts Systems Virtual Institute S3VI](https://www.nasa.gov/smallsat-institute/)
