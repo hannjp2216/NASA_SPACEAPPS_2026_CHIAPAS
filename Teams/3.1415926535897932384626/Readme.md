@@ -1,10 +1,10 @@
-#Team 3.1415926535897932384626 
+# Team 3.1415926535897932384626 
 
 
 ________
 
 
-##ABOUT 
+## ABOUT 
 
 
 **About the Team**
@@ -17,7 +17,7 @@ Designing a space mission requires careful consideration of competing demands, i
 __________
 
 
-##TEAM MEMBERS
+## TEAM MEMBERS
 
 
 *Carlos Adrián Alarcón Valencia*
